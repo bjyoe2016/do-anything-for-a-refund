@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do Anything For A Refund — Win Your Airbnb Dispute</title>
+<meta name="description" content="Templates, services, and protection for Airbnb hosts and guests fighting disputes, false claims, refunds, and account suspensions. Built by an operator.">
+<meta property="og:title" content="Do Anything For A Refund — Win Your Airbnb Dispute">
+<meta property="og:description" content="The dispute toolkit for Airbnb hosts and guests. DIY templates, done-for-you filing, account reinstatement, and proactive protection.">
+<meta property="og:url" content="https://doanythingforarefund.com">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --gold-dim: rgba(201,168,76,0.15);
+    --bg: #0A0A0A;
+    --surface: #111111;
+    --surface2: #161616;
+    --border: rgba(201,168,76,0.2);
+    --text: #F0EDE8;
+    --muted: #888;
+    --white: #FFFFFF;
+    --red: #C44545;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.4;
+  }
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 48px;
+    background: rgba(10,10,10,0.85); backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 3px; color: var(--gold); }
+  .nav-links { display: flex; gap: 36px; list-style: none; }
+  .nav-links a {
+    color: var(--muted); text-decoration: none; font-size: 13px;
+    letter-spacing: 1.5px; text-transform: uppercase; transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold); color: #000;
+    padding: 10px 24px; font-size: 12px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    text-decoration: none; transition: all 0.3s;
+  }
+  .nav-cta:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+  .hero {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden; padding: 120px 48px 80px;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(201,168,76,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 40% 40% at 80% 80%, rgba(196,69,69,0.04) 0%, transparent 50%),
+      linear-gradient(180deg, #0A0A0A 0%, #0D0D0D 100%);
+  }
+  .hero-content { position: relative; z-index: 2; text-align: center; max-width: 920px; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-size: 11px; letter-spacing: 4px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 32px;
+    opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
+  }
+  .hero-eyebrow::before, .hero-eyebrow::after {
+    content: ''; width: 40px; height: 1px;
+    background: var(--gold); opacity: 0.5;
+  }
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(56px, 9vw, 120px);
+    line-height: 0.92; letter-spacing: 2px;
+    color: var(--white); margin-bottom: 16px;
+    opacity: 0; animation: fadeUp 0.8s 0.4s forwards;
+  }
+  .hero-title span {
+    color: var(--gold); font-family: 'Instrument Serif', serif;
+    font-style: italic; font-size: 0.85em;
+  }
+  .hero-subtitle {
+    font-size: clamp(17px, 2.2vw, 22px);
+    color: var(--muted); font-weight: 300;
+    letter-spacing: 0.5px; line-height: 1.5;
+    margin-bottom: 48px; max-width: 720px; margin-left: auto; margin-right: auto;
+    opacity: 0; animation: fadeUp 0.8s 0.6s forwards;
+  }
+  .hero-stats {
+    display: flex; justify-content: center; gap: 56px;
+    margin-bottom: 56px; flex-wrap: wrap;
+    opacity: 0; animation: fadeUp 0.8s 0.8s forwards;
+  }
+  .stat { text-align: center; }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px; color: var(--gold); line-height: 1; display: block;
+  }
+  .stat-label {
+    font-size: 11px; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--muted); margin-top: 4px;
+  }
+  .hero-cta-group {
+    display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+    opacity: 0; animation: fadeUp 0.8s 1s forwards;
+  }
+  .btn-primary {
+    background: var(--gold); color: #000;
+    padding: 18px 44px; font-size: 13px; font-weight: 600;
+    letter-spacing: 2.5px; text-transform: uppercase;
+    text-decoration: none; display: inline-block;
+    transition: all 0.3s; position: relative; overflow: hidden;
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(201,168,76,0.3); }
+  .btn-secondary {
+    border: 1px solid var(--border); color: var(--text);
+    padding: 18px 44px; font-size: 13px; font-weight: 400;
+    letter-spacing: 2px; text-transform: uppercase;
+    text-decoration: none; display: inline-block; transition: all 0.3s;
+  }
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+  .marquee-bar { background: var(--gold); padding: 14px 0; overflow: hidden; white-space: nowrap; }
+  .marquee-inner { display: inline-flex; animation: marquee 24s linear infinite; }
+  .marquee-item { font-family: 'Bebas Neue', sans-serif; font-size: 15px; letter-spacing: 3px; color: #000; padding: 0 40px; }
+  .marquee-dot { color: rgba(0,0,0,0.4); }
+
+  section { position: relative; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
+  .section-label {
+    font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 16px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .section-label::after {
+    content: ''; flex: 1; max-width: 40px; height: 1px;
+    background: var(--gold); opacity: 0.4;
+  }
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1; letter-spacing: 1px; color: var(--white); margin-bottom: 20px;
+  }
+  .section-title em {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic; color: var(--gold); font-size: 1.05em;
+  }
+  .section-intro { font-size: 16px; color: var(--muted); line-height: 1.7; max-width: 640px; }
+
+  .who-section {
+    padding: 100px 0; background: var(--surface);
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  }
+  .who-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; margin-top: 60px; }
+  .who-card {
+    background: var(--surface2); padding: 48px 40px;
+    border: 1px solid transparent; transition: all 0.4s;
+    position: relative; overflow: hidden;
+  }
+  .who-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0;
+    height: 2px; background: var(--gold); transform: scaleX(0); transition: transform 0.4s;
+  }
+  .who-card:hover::before { transform: scaleX(1); }
+  .who-card:hover { border-color: var(--border); background: #1a1a1a; }
+  .who-icon { font-size: 32px; margin-bottom: 20px; display: block; }
+  .who-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; letter-spacing: 2px; color: var(--white); margin-bottom: 16px; }
+  .who-desc { font-size: 15px; color: var(--muted); line-height: 1.7; margin-bottom: 24px; }
+  .who-list { list-style: none; }
+  .who-list li {
+    font-size: 13px; color: var(--text); padding: 8px 0;
+    display: flex; align-items: flex-start; gap: 10px;
+  }
+  .who-list li::before { content: '✓'; color: var(--gold); font-weight: 600; flex-shrink: 0; }
+
+  .products-section { padding: 120px 0; }
+  .products-header { max-width: 600px; margin-bottom: 80px; }
+  .products-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+  .product-card {
+    background: var(--surface); padding: 48px 40px;
+    position: relative; border: 1px solid transparent;
+    transition: all 0.4s; display: flex; flex-direction: column;
+  }
+  .product-card.featured {
+    background: linear-gradient(135deg, #181510 0%, #1a1600 50%, #161410 100%);
+    border-color: var(--border) !important;
+  }
+  .product-card.featured::after {
+    content: 'MOST URGENT'; position: absolute; top: -1px; right: 32px;
+    background: var(--gold); color: #000; font-size: 9px; font-weight: 700;
+    letter-spacing: 2px; padding: 6px 14px;
+  }
+  .product-card:hover { border-color: var(--border); transform: translateY(-4px); }
+  .product-badge { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 24px; }
+  .product-name { font-family: 'Bebas Neue', sans-serif; font-size: 30px; letter-spacing: 2px; color: var(--white); line-height: 1.1; margin-bottom: 8px; }
+  .product-tagline { font-size: 14px; color: var(--muted); margin-bottom: 32px; line-height: 1.6; flex: 1; }
+  .product-price { font-family: 'Bebas Neue', sans-serif; font-size: 52px; color: var(--gold); line-height: 1; margin-bottom: 4px; }
+  .product-price-note { font-size: 12px; color: var(--muted); margin-bottom: 32px; letter-spacing: 1px; }
+  .product-features { list-style: none; margin-bottom: 40px; }
+  .product-features li {
+    font-size: 13px; color: var(--text); padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .product-features li::before { content: '→'; color: var(--gold); font-size: 12px; flex-shrink: 0; }
+  .btn-product {
+    background: transparent; border: 1px solid var(--border); color: var(--text);
+    padding: 16px 32px; font-size: 12px; font-weight: 500; letter-spacing: 2px;
+    text-transform: uppercase; text-decoration: none; text-align: center;
+    display: block; transition: all 0.3s; cursor: pointer;
+  }
+  .btn-product:hover, .featured .btn-product { background: var(--gold); border-color: var(--gold); color: #000; }
+  .featured .btn-product:hover { background: var(--gold-light); }
+  .btn-product[href="#"] { opacity: 0.55; pointer-events: none; }
+
+  .deadlines-section {
+    padding: 100px 0; background: var(--surface);
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  }
+  .deadlines-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin-top: 60px; }
+  .deadline-card {
+    background: var(--surface2); padding: 36px 28px; text-align: center;
+    border: 1px solid transparent; transition: border-color 0.3s;
+  }
+  .deadline-card:hover { border-color: var(--border); }
+  .deadline-num { font-family: 'Bebas Neue', sans-serif; font-size: 56px; color: var(--gold); line-height: 1; }
+  .deadline-unit { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+  .deadline-label { font-size: 14px; color: var(--text); margin-top: 16px; line-height: 1.5; }
+
+  .cross-sell-section {
+    padding: 120px 48px; text-align: center; position: relative; overflow: hidden;
+  }
+  .cross-sell-bg {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 80% at 50% 50%, rgba(201,168,76,0.06) 0%, transparent 70%);
+  }
+  .cross-sell-content { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; }
+  .cross-sell-eyebrow { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 24px; }
+  .cross-sell-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(40px, 6vw, 72px); line-height: 1; color: var(--white); margin-bottom: 24px; }
+  .cross-sell-title span { color: var(--gold); font-family: 'Instrument Serif', serif; font-style: italic; font-size: 1.02em; }
+  .cross-sell-desc { font-size: 17px; color: var(--muted); line-height: 1.7; margin-bottom: 40px; }
+
+  footer { background: #050505; border-top: 1px solid var(--border); padding: 60px 48px 40px; }
+  .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+  .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 4px; color: var(--gold); }
+  .footer-logo span { display: block; font-family: 'DM Sans', sans-serif; font-size: 11px; letter-spacing: 3px; color: var(--muted); font-weight: 300; margin-top: 2px; }
+  .footer-links { display: flex; gap: 32px; list-style: none; }
+  .footer-links a { color: var(--muted); text-decoration: none; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; transition: color 0.3s; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { font-size: 11px; color: #444; letter-spacing: 1px; text-align: center; width: 100%; margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.04); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    .container { padding: 0 24px; }
+    .hero { padding: 100px 24px 60px; }
+    .hero-stats { gap: 28px; }
+    .who-grid { grid-template-columns: 1fr; }
+    .products-grid { grid-template-columns: 1fr; gap: 16px; }
+    .deadlines-grid { grid-template-columns: repeat(2, 1fr); }
+    .product-card:hover { transform: none; }
+    footer { padding: 40px 24px 32px; }
+    .footer-inner { flex-direction: column; align-items: flex-start; }
+    .cross-sell-section { padding: 80px 24px; }
+  }
+  @media (max-width: 600px) {
+    .deadlines-grid { grid-template-columns: 1fr; }
+    .hero-stats { flex-wrap: wrap; gap: 24px; }
+    .hero-cta-group { flex-direction: column; align-items: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">DO ANYTHING FOR A REFUND</div>
+  <ul class="nav-links">
+    <li><a href="#who">Who It's For</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#deadlines">Deadlines</a></li>
+  </ul>
+  <a href="#products" class="nav-cta">Get Help Now</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Airbnb Disputes Done Right</div>
+    <h1 class="hero-title">Win Your<br><span>Refund.</span></h1>
+    <p class="hero-subtitle">Templates, services, and protection for Airbnb hosts and guests. Built by an operator who's been through every kind of dispute. The first 72 hours decide everything &mdash; we know what to do with them.</p>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">72hr</span><span class="stat-label">Response Window</span></div>
+      <div class="stat"><span class="stat-num">5</span><span class="stat-label">Battle-Tested Products</span></div>
+      <div class="stat"><span class="stat-num">$83K</span><span class="stat-label">Recovered for Hosts</span></div>
+    </div>
+    <div class="hero-cta-group">
+      <a href="#products" class="btn-primary">Browse Products</a>
+      <a href="#deadlines" class="btn-secondary">Know the Deadlines</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-bar">
+  <div class="marquee-inner">
+    <span class="marquee-item">DAMAGE CLAIMS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">FALSE REVIEWS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">ACCOUNT SUSPENSIONS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">REFUND DENIALS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">AIRCOVER REJECTIONS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">DAMAGE CLAIMS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">FALSE REVIEWS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">ACCOUNT SUSPENSIONS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">REFUND DENIALS</span><span class="marquee-item marquee-dot">&bull;</span>
+    <span class="marquee-item">AIRCOVER REJECTIONS</span><span class="marquee-item marquee-dot">&bull;</span>
+  </div>
+</div>
+
+<section id="who" class="who-section">
+  <div class="container">
+    <div class="section-label">Who This Is For</div>
+    <h2 class="section-title">Two Sides. <em>Same Problem.</em></h2>
+    <p class="section-intro">Airbnb's dispute system is opaque, fast-moving, and stacked toward whoever files first. Whether you're a host or a guest, the mechanics of winning are the same: documentation, deadlines, and the right words at the right time.</p>
+    <div class="who-grid">
+      <div class="who-card">
+        <span class="who-icon">🏠</span>
+        <div class="who-title">Hosts</div>
+        <p class="who-desc">If you've had a guest file a fake damage claim, watched Airbnb side against your evidence, or had your account suspended without warning &mdash; you know how fast this can go sideways.</p>
+        <ul class="who-list">
+          <li>Guest filed a false damage claim</li>
+          <li>Account suspended or listing removed</li>
+          <li>Payout withheld or clawed back</li>
+          <li>AirCover claim denied</li>
+          <li>Resolution Center decision against you</li>
+          <li>Superhost status stripped unfairly</li>
+        </ul>
+      </div>
+      <div class="who-card">
+        <span class="who-icon">🧳</span>
+        <div class="who-title">Guests</div>
+        <p class="who-desc">If a host kept your security deposit, the listing wasn't as described, or Airbnb refused to refund a cancelled trip &mdash; you have more leverage than they want you to know.</p>
+        <ul class="who-list">
+          <li>Host kept deposit unfairly</li>
+          <li>Listing wasn't as described</li>
+          <li>Refund denied for legitimate cancellation</li>
+          <li>Safety issue Airbnb refused to address</li>
+          <li>Banned or restricted without cause</li>
+          <li>Cleaning fee dispute lost</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="products-section">
+  <div class="container">
+    <div class="products-header">
+      <div class="section-label">The Toolkit</div>
+      <h2 class="section-title">Five Products. <em>One Outcome.</em></h2>
+      <p class="section-intro">Pick what matches your situation. DIY if you have time and want to learn the system. Done-for-you if the clock is ticking and the stakes are high. Protection if you want to never need any of it.</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- Product A: DIY Dispute Kit ($47) — STRIPE LINK LIVE -->
+      <div class="product-card">
+        <div class="product-badge">Product A &middot; Digital</div>
+        <h3 class="product-name">DIY Dispute Kit</h3>
+        <p class="product-tagline">For hosts or guests who want to fight their own case &mdash; without losing the 72-hour window.</p>
+        <div class="product-price">$47</div>
+        <div class="product-price-note">One-time. Instant download.</div>
+        <ul class="product-features">
+          <li>How the Resolution Center actually works</li>
+          <li>5-layer evidence package formula</li>
+          <li>4 word-for-word dispute templates</li>
+          <li>Escalation script (chat, phone, social)</li>
+          <li>Account suspension appeal letter</li>
+          <li>Deadline cheat sheet</li>
+        </ul>
+        <a href="https://buy.stripe.com/6oUcN4gV0aqs85K6lx0oM0h" class="btn-product" data-stripe="diy-kit">Get the Kit &rarr;</a>
+      </div>
+
+      <!-- Product B: DFY Dispute Filing ($197) — TODO: paste live Stripe payment link -->
+      <div class="product-card featured">
+        <div class="product-badge">Product B &middot; Done-For-You</div>
+        <h3 class="product-name">DFY Dispute Filing</h3>
+        <p class="product-tagline">We review your case, build the evidence package, and submit the dispute on your behalf. Includes one round of escalation if denied.</p>
+        <div class="product-price">$197</div>
+        <div class="product-price-note">One case. 24&ndash;48 hour turnaround.</div>
+        <ul class="product-features">
+          <li>Case intake + evidence audit</li>
+          <li>Professional dispute letter drafted</li>
+          <li>Submitted on your behalf</li>
+          <li>Follow-up escalation if denied</li>
+          <li>Outcome summary report</li>
+          <li>Recommended add-ons noted</li>
+        </ul>
+        <!-- TODO(joy): replace href="#" with real https://buy.stripe.com/... link for $197 DFY Dispute Filing -->
+        <a href="#" class="btn-product" data-stripe-todo="dfy-filing-197">Start Filing &rarr;</a>
+      </div>
+
+      <!-- Product C: Account Reinstatement Service ($297) — TODO: paste live Stripe link -->
+      <div class="product-card">
+        <div class="product-badge">Product C &middot; High-Touch</div>
+        <h3 class="product-name">Account Reinstatement</h3>
+        <p class="product-tagline">For hosts who've been suspended or deplatformed. We write the appeal, package the evidence, and run it through up to three rounds.</p>
+        <div class="product-price">$297</div>
+        <div class="product-price-note">Up to 3 rounds of appeals included.</div>
+        <ul class="product-features">
+          <li>Suspension audit (root cause)</li>
+          <li>Appeal letter in Airbnb's framing</li>
+          <li>Documentation package built</li>
+          <li>Trust &amp; Safety escalation if needed</li>
+          <li>Up to 3 appeal rounds</li>
+          <li>Email + phone communication</li>
+        </ul>
+        <!-- TODO(joy): replace href="#" with real https://buy.stripe.com/... link for $297 Account Reinstatement -->
+        <a href="#" class="btn-product" data-stripe-todo="reinstatement-297">Reinstate My Account &rarr;</a>
+      </div>
+
+      <!-- Product D: Dispute Audit ($97) — TODO: paste live Stripe link -->
+      <div class="product-card">
+        <div class="product-badge">Product D &middot; Quick Win</div>
+        <h3 class="product-name">Dispute Audit</h3>
+        <p class="product-tagline">Submit your case. Within 24 hours, get a written verdict: winnable or not, and exactly what to do next.</p>
+        <div class="product-price">$97</div>
+        <div class="product-price-note">24-hour turnaround. Async.</div>
+        <ul class="product-features">
+          <li>Case intake form</li>
+          <li>Strength-of-case assessment</li>
+          <li>Recommended approach</li>
+          <li>Specific next steps</li>
+          <li>Path to DFY Filing if winnable</li>
+          <li>No call required</li>
+        </ul>
+        <!-- TODO(joy): replace href="#" with real https://buy.stripe.com/... link for $97 Dispute Audit -->
+        <a href="#" class="btn-product" data-stripe-todo="audit-97">Audit My Case &rarr;</a>
+      </div>
+
+      <!-- Product E: Airbnb Proof Bundle ($127) — TODO: paste live Stripe link -->
+      <div class="product-card">
+        <div class="product-badge">Product E &middot; Prevention</div>
+        <h3 class="product-name">Airbnb Proof Bundle</h3>
+        <p class="product-tagline">For hosts who want to make their listing dispute-proof before something goes wrong. The protective documentation system.</p>
+        <div class="product-price">$127</div>
+        <div class="product-price-note">One-time. Instant download.</div>
+        <ul class="product-features">
+          <li>Pre-arrival photo protocol</li>
+          <li>House rules that hold up in disputes</li>
+          <li>Check-in / check-out scripts</li>
+          <li>Damage documentation system</li>
+          <li>Guest screening red flag checklist</li>
+          <li>What to say (and not say) in messages</li>
+        </ul>
+        <!-- TODO(joy): replace href="#" with real https://buy.stripe.com/... link for $127 Airbnb Proof Bundle -->
+        <a href="#" class="btn-product" data-stripe-todo="proof-bundle-127">Protect My Listing &rarr;</a>
+      </div>
+
+      <!-- Bundle card placeholder for the future $497 all-five bundle -->
+      <div class="product-card">
+        <div class="product-badge">Coming Soon &middot; Bundle</div>
+        <h3 class="product-name">The Complete System</h3>
+        <p class="product-tagline">All five products. Save $264 vs. buying separately. The full Airbnb protection &amp; recovery toolkit for serious operators.</p>
+        <div class="product-price">$497</div>
+        <div class="product-price-note">Save $264. Bundle launches once the suite is fully wired.</div>
+        <ul class="product-features">
+          <li>DIY Dispute Kit ($47)</li>
+          <li>DFY Dispute Filing credit ($197)</li>
+          <li>Account Reinstatement credit ($297)</li>
+          <li>Dispute Audit ($97)</li>
+          <li>Airbnb Proof Bundle ($127)</li>
+          <li>Total value: $761</li>
+        </ul>
+        <a href="#" class="btn-product" data-stripe-todo="complete-bundle-497">Notify Me &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="deadlines" class="deadlines-section">
+  <div class="container">
+    <div class="section-label">Critical Windows</div>
+    <h2 class="section-title">If You Miss These, <em>You Lose.</em></h2>
+    <p class="section-intro">Airbnb's most important decision windows close fast. When in doubt, assume 72 hours. The Rule of 72 has saved more cases than any other single piece of advice in this entire toolkit.</p>
+    <div class="deadlines-grid">
+      <div class="deadline-card">
+        <div class="deadline-num">72</div>
+        <div class="deadline-unit">Hours</div>
+        <div class="deadline-label">Time to respond after a dispute is opened. Miss it, Airbnb decides without you.</div>
+      </div>
+      <div class="deadline-card">
+        <div class="deadline-num">14</div>
+        <div class="deadline-unit">Days</div>
+        <div class="deadline-label">Window to file a damage claim after guest checkout. Hard cap.</div>
+      </div>
+      <div class="deadline-card">
+        <div class="deadline-num">30</div>
+        <div class="deadline-unit">Days</div>
+        <div class="deadline-label">Time to appeal a Resolution Center decision or an account suspension.</div>
+      </div>
+      <div class="deadline-card">
+        <div class="deadline-num">120</div>
+        <div class="deadline-unit">Days</div>
+        <div class="deadline-label">Outer chargeback window. Card-dependent. Last-resort move only.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cross-sell-section">
+  <div class="cross-sell-bg"></div>
+  <div class="cross-sell-content">
+    <div class="cross-sell-eyebrow">Operator-to-Operator</div>
+    <h2 class="cross-sell-title">Built inside the <span>ATL STR Network.</span></h2>
+    <p class="cross-sell-desc">If you run short-term rentals in Atlanta, the same playbook that builds your business protects it. Every dispute product you see here was field-tested by hosts in our 3,000-member network &mdash; the people who deal with this every week.</p>
+    <a href="https://atlstrnetwork.com" class="btn-primary">Visit ATL STR Network</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">DO ANYTHING FOR A REFUND<span>An ATL STR Network Company</span></div>
+    <ul class="footer-links">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#who">Who It's For</a></li>
+      <li><a href="#deadlines">Deadlines</a></li>
+      <li><a href="https://atlstrnetwork.com">ATL STR Network</a></li>
+    </ul>
+    <div class="footer-copy">&copy; 2026 Do Anything For A Refund. All rights reserved. Not affiliated with Airbnb, Inc.</div>
+  </div>
+</footer>
+
+<script>
+  // Reveal-on-scroll for product/who cards
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.who-card, .product-card, .deadline-card').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
